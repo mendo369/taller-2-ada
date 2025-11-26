@@ -1,0 +1,21 @@
+{
+    "compilerOptions": {
+        // "target" define la versión de ECMAScript objetivo para el código generado.
+        // "ES2020" o "ES2015" (o "ES6") son suficientes para incluir 'fill'.
+        "target": "ES2020",
+        // "lib" especifica qué bibliotecas de tipos incluir.
+        // Incluye las versiones modernas de ECMAScript.
+        "lib": [
+            "ES2020", // Incluye ES2015, ES2016, etc.
+            "DOM" // Incluye tipos para el navegador, útil si usas DOM (aunque para Node.js puro, no siempre es necesario).
+        ],
+        // Otras opciones comunes que puedes agregar según necesites:
+        // "module": "commonjs",       // Para Node.js
+        // "outDir": "./dist",         // Carpeta donde se generan los archivos .js
+        // "rootDir": "./src",         // Carpeta donde están tus archivos .ts fuente
+        // "strict": true,             // Habilita todas las verificaciones estrictas
+        // "esModuleInterop": true,    // Mejora la interoperabilidad con módulos
+        // "skipLibCheck": true,       // Acelera la compilación omitiendo chequeos en archivos .d.ts
+        // "forceConsistentCasingInFileNames": true // Fuerza consistencia en mayúsculas/minúsculas de nombres de archivo
+    }
+}
